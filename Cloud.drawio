@@ -65,7 +65,11 @@
           <mxGeometry height="78" width="78" x="374" y="1080" as="geometry" />
         </mxCell>
         <mxCell id="HjhpKt_WMQVKE0qfeSwV-1" edge="1" parent="1" source="AaFcE2teYaFq-z1Wnrs1-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.255;entryY=0.027;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="AaFcE2teYaFq-z1Wnrs1-44">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390.1" y="330.3" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
