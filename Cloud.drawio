@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="Xfxj7G2vciFj5A-ydxnr">
-    <mxGraphModel dx="1411" dy="889" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2135" dy="1346" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -17,13 +17,7 @@
           <mxGeometry height="290" width="420" x="220" y="360" as="geometry" />
         </mxCell>
         <mxCell id="AaFcE2teYaFq-z1Wnrs1-46" parent="AaFcE2teYaFq-z1Wnrs1-45" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.alb_application_load_balancer_01;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
-          <mxGeometry height="40.2" width="47.400000000000006" x="170" y="20" as="geometry" />
-        </mxCell>
-        <mxCell id="AaFcE2teYaFq-z1Wnrs1-47" parent="AaFcE2teYaFq-z1Wnrs1-45" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
-          <mxGeometry height="47.4" width="47.4" x="40" y="160" as="geometry" />
-        </mxCell>
-        <mxCell id="AaFcE2teYaFq-z1Wnrs1-54" edge="1" parent="AaFcE2teYaFq-z1Wnrs1-45" source="AaFcE2teYaFq-z1Wnrs1-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="AaFcE2teYaFq-z1Wnrs1-47">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry height="90" width="106.12" x="170" y="20" as="geometry" />
         </mxCell>
         <mxCell id="AaFcE2teYaFq-z1Wnrs1-65" edge="1" parent="1" source="AaFcE2teYaFq-z1Wnrs1-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="AaFcE2teYaFq-z1Wnrs1-64">
           <mxGeometry relative="1" as="geometry">
@@ -84,15 +78,6 @@
         <mxCell id="AaFcE2teYaFq-z1Wnrs1-52" parent="AaFcE2teYaFq-z1Wnrs1-44" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.nat_gateway;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
           <mxGeometry height="41.699999999999996" width="51.6" x="190" y="330" as="geometry" />
         </mxCell>
-        <mxCell id="AaFcE2teYaFq-z1Wnrs1-51" parent="AaFcE2teYaFq-z1Wnrs1-44" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
-          <mxGeometry height="47.4" width="47.4" x="350" y="210" as="geometry" />
-        </mxCell>
-        <mxCell id="AaFcE2teYaFq-z1Wnrs1-56" edge="1" parent="AaFcE2teYaFq-z1Wnrs1-44" source="AaFcE2teYaFq-z1Wnrs1-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.664;entryY=0.152;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="AaFcE2teYaFq-z1Wnrs1-52">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="AaFcE2teYaFq-z1Wnrs1-57" edge="1" parent="1" source="AaFcE2teYaFq-z1Wnrs1-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.277;entryY=0.019;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="AaFcE2teYaFq-z1Wnrs1-52">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="AaFcE2teYaFq-z1Wnrs1-64" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.backup_aws_backup_support_for_amazon_s3;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="78" width="78" x="374" y="1080" as="geometry" />
         </mxCell>
@@ -102,9 +87,6 @@
               <mxPoint x="390.1" y="330.3" />
             </Array>
           </mxGeometry>
-        </mxCell>
-        <mxCell id="AaFcE2teYaFq-z1Wnrs1-55" edge="1" parent="1" source="AaFcE2teYaFq-z1Wnrs1-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="AaFcE2teYaFq-z1Wnrs1-51">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
